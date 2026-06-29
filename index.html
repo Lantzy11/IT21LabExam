@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nolan Pogi Student Cipher</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>Augustus Student Cipher</h1>
+
+        <label>Full name</label>
+        <input type="text" id="fullname" placeholder="Enter Full Name">
+
+        <label>Year Level</label>
+        <input type="number" id="year" placeholder="1">
+
+        <label>Course</label>
+        <input type="text" id="course" placeholder="BSIT">
+
+        <label>Key (1-25)</label>
+        <input type="number" id="key" min="1" max="25" placeholder="3">
+
+        <div class="buttons">
+            <button onclick="encryptText()">Encrypt</button>
+            <button onclick="decryptText()">Decrypt</button>
+        </div>
+
+        <div class="output">
+            <h3>Plaintext</h3>
+            <textarea id="plaintext" readonly></textarea>
+
+            <h3>Result</h3>
+            <textarea id="result" readonly></textarea>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
